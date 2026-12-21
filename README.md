@@ -125,24 +125,25 @@ The following tests will be performed to verify functionality and security:
 
 ## 10. Screenshots and Project Images
 
-- Figure 1: ESP32-CAM hardware setup.
-- Figure 2: Arduino IDE configuration.
-- Figure 3: Successful program upload.
-- Figure 4: Password-protected wireless access point.
-- Figure 5: Camera web server interface.
-- Figure 6: Live video demonstration.
+- Figure 1: ![image alt](https://github.com/josehernandez-code/ESP32-CAM-Security-System/blob/f0a717a2feae6da749e3884ded9215aa20e5f0cc/20261113_173500.png)
 
-## 11. Video Demonstration
+  
+- Figure 2: ![image alt](https://github.com/josehernandez-code/ESP32-CAM-Security-System/blob/495a18a20758ae90f1d4e05edec3e62bda4d09b0/image.png)
 
-Video link: [Insert demonstration link]
 
-## 12. Conclusion
+- Figure 3: ![image alt](https://github.com/josehernandez-code/ESP32-CAM-Security-System/blob/495a18a20758ae90f1d4e05edec3e62bda4d09b0/image2.png)
+
+
+- Figure 5: ![image alt](https://github.com/josehernandez-code/ESP32-CAM-Security-System/blob/495a18a20758ae90f1d4e05edec3e62bda4d09b0/image3.png)
+
+
+## 11. Conclusion
 
 This project demonstrates how an ESP32-CAM can be used to develop a low-cost wireless surveillance system while incorporating fundamental cybersecurity concepts. By establishing a password-protected access point, the device reduces its dependence on external networks and restricts unauthorized wireless connections.
 
 The project provides practical experience with microcontrollers, wireless networking, access control, and IoT security.
 
-## 13. Resources and References
+## 12. Resources and References
 
 - [Random Nerd Tutorials – ESP32-CAM: Set Access Point for Web Server](https://randomnerdtutorials.com/esp32-cam-access-point-ap-web-server/)
 
